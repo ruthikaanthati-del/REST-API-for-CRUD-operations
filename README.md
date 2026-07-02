@@ -11,10 +11,10 @@ A simple REST API built using Node.js and Express.js to perform CRUD operations 
 
 ## Installation
 
-```bash
+
 npm install
 node server.js
-```
+
 
 ## API Endpoints
 
